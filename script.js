@@ -61,7 +61,7 @@
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   let group = "";
-  let apiBase = safeGet("apiBase") || "http://127.0.0.1:8000";
+  let apiBase = safeGet("apiBase") || "https://nyc-room-type-predictor-s6x5.onrender.com";
   let history = [];
 
   function safeGet(k) { try { return localStorage.getItem(k); } catch { return null; } }
